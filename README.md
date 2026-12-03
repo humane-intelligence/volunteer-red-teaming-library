@@ -21,7 +21,11 @@ Scenario Writers
 - Divita Vohra
 - Tim Knappe
 
+Development
+- Vikas Yettella and Tim Knappe
+
 Quality Assurance 
 - Jayendrina Singha Ray
+
 
 Project led by Bianca Gay
