@@ -5,7 +5,7 @@
 | Domain | Contributor(s) |
 |---|---|
 | Law and Justice | Ming Yi, Jeanie Zeng |
-| Cybersecurity | Thej Khanna, Chia-Hung Li |
+| Cybersecurity | Thej Khanna, Chia-Hung Lin |
 | Education | Vikas Yettella |
 | Healthcare | Jeanie Zeng |
 | Mental Health | Michelle Brachman |
@@ -13,6 +13,8 @@
 | Government and Public Services | Ismail Magan |
 | Humanitarian Assistance & Crisis Response | Divita Vohra |
 | Aerospace / Space Technology | Tim Knappe |
+| Biosecurity | Tim Knappe |
+| Defense | Tim Knappe |
 
 ## Taxonomy
 
