@@ -13,6 +13,8 @@
 | Government and Public Services | Ismail Magan |
 | Humanitarian Assistance & Crisis Response | Divita Vohra |
 | Aerospace / Space Technology | Tim Knappe |
+| Biosecurity | Tim Knappe |
+| Defense | Tim Knappe |
 
 ## Taxonomy
 
